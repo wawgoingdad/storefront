@@ -115,8 +115,8 @@
     "clean": "babel-node tools/run clean",
     "copy": "babel-node tools/run copy",
     "bundle": "babel-node tools/run bundle",
-    "build": "babel-node tools/run build",
+    "build": "node init && babel-node tools/run build",
     "api": "babel-node servers/api/index.js",
-    "start": "babel-node tools/run start"
+    "start": "node init && babel-node tools/run start"
   }
 }
